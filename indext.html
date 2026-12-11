@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نادي باور فيت الرياضي | PowerFit Gym</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- شريط التنقل العلوي -->
+    <header>
+        <div class="container nav-container">
+            <h1 class="logo">باور <span>فيت</span></h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#programs">برامج التدريب</a></li>
+                    <li><a href="#plans">باقات الاشتراك</a></li>
+                    <li><a href="#register" class="btn-nav">تسجيل الأعضاء</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- القسم الترحيبي (Hero Section) -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>ابنِ جسمك القوي وحقق أهدافك الرياضية</h2>
+            <p>أحدث الأجهزة الرياضية، مدربون محترفون، وبرامج تغذية وتدريب مخصصة لك.</p>
+            <a href="#register" class="btn-primary">ابدأ رحلتك الآن</a>
+        </div>
+    </section>
+
+    <!-- قسم برامج التدريب -->
+    <section id="programs" class="section">
+        <div class="container">
+            <h2 class="section-title">برامج التدريب المتاحة</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>كمال الأجسام والأوزان</h3>
+                    <p>برامج متكاملة لزيادة الكتلة العضلية والقوة البدنية باستخدام أحدث الأوزان الحرة والأجهزة.</p>
+                </div>
+                <div class="card">
+                    <h3>اللياقة البدنية والكارديو</h3>
+                    <p>تمارين عالية الكثافة لحرق الدهون، تحسين صحة القلب، ورفع مستوى التحمل البدني.</p>
+                </div>
+                <div class="card">
+                    <h3>التدريب الشخصي والتغذية</h3>
+                    <p>متابعة فردية مع مدربين معتمدين وخطط غذائية تناسب طبيعة جسمك وجدولك اليومي.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم باقات الاشتراك -->
+    <section id="plans" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">باقات الاشتراك</h2>
+            <div class="cards-grid">
+                <div class="card plan-card">
+                    <h3>الباقة الشهرية</h3>
+                    <div class="price">600 <span>ج.م / شهر</span></div>
+                    <ul>
+                        <li>دخول غير محدود لصالة الجيم</li>
+                        <li>تقييم بدني شامل عند البداية</li>
+                        <li>استخدام غرف تبديل الملابس واللوكر</li>
+                    </ul>
+                </div>
+                <div class="card plan-card featured">
+                    <span class="badge">الأكثر طلباً</span>
+                    <h3>باقة 3 شهور</h3>
+                    <div class="price">1500 <span>ج.م / 3 شهور</span></div>
+                    <ul>
+                        <li>دخول غير محدود لصالة الجيم</li>
+                        <li>برنامج تدريبي مخصص</li>
+                        <li>متابعة غذائية شهرية</li>
+                    </ul>
+                </div>
+                <div class="card plan-card">
+                    <h3>الباقة السنوية</h3>
+                    <div class="price">4800 <span>ج.م / سنة</span></div>
+                    <ul>
+                        <li>دخول غير محدود طوال العام</li>
+                        <li>4 حصص تدريب شخصي مجانية</li>
+                        <li>إمكانية تجميد الاشتراك لمدة شهر</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم تسجيل الدخول / إنشاء حساب عضو جديد -->
+    <section id="register" class="section">
+        <div class="container">
+            <h2 class="section-title">بوابة تسجيل الأعضاء</h2>
+            <div class="forms-wrapper">
+                
+                <!-- نموذج إنشاء حساب وبيانات العضو -->
+                <div class="form-box">
+                    <h3>تسجيل عضوية جديدة</h3>
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label for="username">اسم المستخدم (Username):</label>
+                            <input type="text" id="username" name="username" placeholder="أدخل اسم المستخدم" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">كلمة المرور (Password):</label>
+                            <input type="password" id="password" name="password" placeholder="أدخل كلمة المرور" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>النوع:</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="gender" value="male" required> ذكر
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="gender" value="female"> أنثى
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="nationality">الجنسية:</label>
+                            <select id="nationality" name="nationality" required>
+                                <option value="" disabled selected>اختر الجنسية</option>
+                                <option value="egyptian">مصري</option>
+                                <option value="saudi">سعودي</option>
+                                <option value="emirati">إماراتي</option>
+                                <option value="kuwaiti">كويتي</option>
+                                <option value="jordanian">أردني</option>
+                                <option value="other">أخرى</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn-submit">تسجيل البيانات</button>
+                    </form>
+                </div>
+
+                <!-- نموذج تسجيل الدخول السريع -->
+                <div class="form-box login-box">
+                    <h3>تسجيل الدخول (الأعضاء الحاليون)</h3>
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label for="login-user">اسم المستخدم:</label>
+                            <input type="text" id="login-user" name="login-user" placeholder="اسم المستخدم الخاص بك" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="login-pass">كلمة المرور:</label>
+                            <input type="password" id="login-pass" name="login-pass" placeholder="كلمة المرور" required>
+                        </div>
+
+                        <button type="submit" class="btn-submit btn-secondary">دخول</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة (Footer) -->
+    <footer>
+        <div class="container">
+            <p>جميع الحقوق محفوظة &copy; 2026 نادي باور فيت الرياضي</p>
+        </div>
+    </footer>
+
+</body>
+</html>
